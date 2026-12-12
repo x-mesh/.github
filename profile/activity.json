@@ -1,6 +1,6 @@
 {
   "org": "x-mesh",
-  "measuredAt": "2026-12-11T23:52:31.136Z",
+  "measuredAt": "2026-12-12T22:40:15.595Z",
   "repositories": {
     "total": 48,
     "private": 22
@@ -63,8 +63,8 @@
     },
     {
       "month": "2026-12",
-      "commits": 1081,
-      "mergedPulls": 573
+      "commits": 1082,
+      "mergedPulls": 598
     }
   ]
 }
